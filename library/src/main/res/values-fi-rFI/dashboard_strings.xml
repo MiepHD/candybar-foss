@@ -194,8 +194,8 @@
     <string name="request_app_disabled">Käytät tämän kuvakepaketin vanhempaa versiota. Pyydetyt kuvakkeet voidaan sisällyttää uusimpaan versioon. Ole hyvä ja päivitä sovellus uusimpaan versioon pyytääksesi kuvakkeita.</string>
     <string name="connection_error_long">Tietoja ei voitu ladata palvelimelta. Tarkista verkkoyhteytesi.</string>
     <string name="unable_to_load_config">Palvelimen tietoja haettaessa tai luettaessa tapahtui virhe.</string>
-    <string name="request_limit">Voit tehdä vain %d pyyntöä säännöllisellä pyynnöllä.</string>
-    <string name="request_used">Olet pyytänyt %d kuvakkeita.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Voit ostaa Premium-pyyntöjä pyytää lisää kuvakkeita.</string>
     <string name="request_limit_reset">Kuvakkeen pyynnön raja nollataan joka päivitys.</string>
     <!-- Regular Request -->

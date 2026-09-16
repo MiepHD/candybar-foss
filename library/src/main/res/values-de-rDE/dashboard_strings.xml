@@ -157,8 +157,8 @@ Google Play Store öffnen, um es herunterzuladen und es zu installieren?</string
     <string name="request_app_disabled">Sie verwenden eine ältere Version dieses Symbolpakets. Die angeforderten Icons könnten in der neuesten Version enthalten sein. Bitte aktualisieren Sie Ihre App auf die neueste Version, um Symbole anzufordern.</string>
     <string name="connection_error_long">Daten konnten nicht vom Server heruntergeladen werden. Bitte überprüfen Sie Ihre Internetverbindung.</string>
     <string name="unable_to_load_config">Während des Abrufs der Daten vom Server ist ein Fehler aufgetreten.</string>
-    <string name="request_limit">Du kannst nur %d Anfrage(n) ohne die Premium Icon-Anfrage tätigen.</string>
-    <string name="request_used">Du hast %d Icon(s) angefragt.</string>
+    <string name="request_limit">Bitte installiere die Google Play Store Version, um Premium Anfragen zu erstelen oder spende etwas über einen der Spendenlinks und sende eine Anfrage wie auf Github (MiepHD/cuscon) erklärt.</string>
+    <string name="request_used"></string>
     <string name="request_limit_buy">Du kannst Premium-Anfragen kaufen, um mehr Icons anzufragen.</string>
     <string name="request_limit_reset">Das Limit der Icon-Anfrage wird mit jedem Update zurückgesetzt.</string>
     <!-- Regular Request -->

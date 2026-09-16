@@ -187,8 +187,8 @@
     <string name="request_app_disabled">您正在使用此图标包的旧版本。所请求的图标可能会包含在最新版本中。 请更新您的应用到最新版本以请求图标。</string>
     <string name="connection_error_long">无法连接服务器，请检查您的网络连接。</string>
     <string name="unable_to_load_config">从服务器获取/读取数据时出错。</string>
-    <string name="request_limit">您在常规图标申请权状态下仅能提交 %d 个适配申请。</string>
-    <string name="request_used">您已申请适配 %d 个图标。</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">您可以购买高级图标申请权来提交更多个图标申请。</string>
     <string name="request_limit_reset">图标申请限制将在每次更新后重置。</string>
     <!-- Regular Request -->

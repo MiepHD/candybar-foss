@@ -193,8 +193,8 @@
     <string name="request_app_disabled">Używasz starszej wersji tej paczki ikon. Żądane ikony mogą być zawarte w najnowszej wersji. Zaktualizuj aplikację do najnowszej wersji, aby poprosić o ikony.</string>
     <string name="connection_error_long">Nie udało się wczytać danych z serwera. Sprawdź swoje połączenie sieciowe.</string>
     <string name="unable_to_load_config">Wystąpił błąd podczas pobierania lub odczytu danych z serwera.</string>
-    <string name="request_limit">Możesz tylko wysyłać zapytania %d z regularnym żądaniem.</string>
-    <string name="request_used">Wysłałeś prośby o %d ikonę/ikon.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Możesz kupić płatne prośby by wysłać więcej próśb o ikony.</string>
     <string name="request_limit_reset">Limit ilości próśb o ikony zostanie zresetowany po każdej aktualizacji.</string>
     <!-- Regular Request -->

@@ -190,8 +190,8 @@
     <string name="request_app_disabled">您使用的是此圖示包的舊版本。請求的圖示可能早已包含在最新版本中。請將您的應用程式更新到最新版本以請求圖示。</string>
     <string name="connection_error_long">無法從伺服器載入資料。請檢查連線狀態。</string>
     <string name="unable_to_load_config">從伺服器讀取資料時發生錯誤。</string>
-    <string name="request_limit">常規圖示申請僅能提交 %d 個圖示申請。</string>
-    <string name="request_used">您已申請 %d 個圖示。</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">請購買高級圖示申請以申請更多圖示。</string>
     <string name="request_limit_reset">圖示申請次數將於每次更新後重置。</string>
     <!-- Regular Request -->

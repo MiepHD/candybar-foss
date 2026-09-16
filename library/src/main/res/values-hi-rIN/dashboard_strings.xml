@@ -191,8 +191,8 @@
     <string name="request_app_disabled">आप इस आइकन पैक के पुराने संस्करण का उपयोग कर रहे हैं। अनुरोधित आइकन नवीनतम संस्करण में शामिल किए जा सकते हैं। आइकन का अनुरोध करने के लिए कृपया अपने ऐप को नवीनतम संस्करण में अपडेट करें।</string>
     <string name="connection_error_long">सर्वर से डेटा लोड करने में असमर्थ. कृपया, अपने नेटवर्क कनेक्शन की जाँच करें।</string>
     <string name="unable_to_load_config">सर्वर से डेटा लाते या पढ़ते समय कोई त्रुटि उत्पन्न हुई.</string>
-    <string name="request_limit">आप %d अनुरोध केवल नियमित अनुरोध के साथ कर सकते हैं.</string>
-    <string name="request_used">आपने %d आइकन (ओं) का अनुरोध किया है</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">आप आइकॉन निवेदन करने के लिए प्रीमियम निवेदन खरीद सकते है </string>
     <string name="request_limit_reset">प्रत्येक निवेदन पर आइकन निवेदन सीमा फिर से गिनी जाएगी</string>
     <!-- Regular Request -->

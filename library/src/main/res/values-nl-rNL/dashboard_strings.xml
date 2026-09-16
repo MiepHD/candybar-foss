@@ -138,8 +138,8 @@
     <string name="request_app_disabled">Je gebruikt een oudere versie van dit icoonpakket. De verzochte iconen zijn mogelijk al toegevoegd. Update de app naar de laatste versie om iconen aan te vragen.</string>
     <string name="connection_error_long">Kan geen gegevens laden van de server. Controleer je netwerkverbinding.</string>
     <string name="unable_to_load_config">Fout bij het ophalen/lezen van gegevens van de server.</string>
-    <string name="request_limit">Je kunt slechts %d verzoek(en) doen met reguliere aanvraag.</string>
-    <string name="request_used">Je hebt %d iconen aangevraagd.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Je kunt Premium aanvragen kopen om meer iconen aan te vragen.</string>
     <string name="request_limit_reset">Icoonaanvraaglimiet wordt teruggezet bij iedere update.</string>
     <!-- Regular Request -->

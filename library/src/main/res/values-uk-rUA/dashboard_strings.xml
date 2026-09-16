@@ -194,8 +194,8 @@
     <string name="request_app_disabled">Ви використовуєте стару версію цього пакета значків. Іконки можуть бути включені в останню версію. Будь ласка, оновіть додаток до останньої версії для піктограм запиту.</string>
     <string name="connection_error_long">Не вдалося завантажити дані з сервера. Будь ласка, перевірте ваше мережеве з\'єднання.</string>
     <string name="unable_to_load_config">Помилка при отриманні даних або читання з сервера.</string>
-    <string name="request_limit">Ви можете зробити лише запити %d за допомогою регулярного запиту.</string>
-    <string name="request_used">Ви запросили %d іконок.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Ви можете купити преміум запити і просити більше значків.</string>
     <string name="request_limit_reset">Ліміт запитів іконок буде скинутий при кожному оновленні.</string>
     <!-- Regular Request -->

@@ -194,8 +194,8 @@
     <string name="request_app_disabled">Utilizaţi o versiune mai veche a acestui pachet de pictograme. Pictogramele solicitate pot fi incluse în ultima versiune. Te rugăm să actualizezi aplicația la cea mai recentă versiune pentru a solicita icoane.</string>
     <string name="connection_error_long">Nu s-au putut încărca datele de la server. Verifică conexiunea la rețea.</string>
     <string name="unable_to_load_config">A aparut o eroare la preluarea sau citirea datelor de pe server.</string>
-    <string name="request_limit">Puteți face doar %d cereri, cu solicitare gratuita.</string>
-    <string name="request_used">Ați solicitat %d pictograme.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Poți cumpăra Cereri Premium pentru a solicita mai multe pictograme.</string>
     <string name="request_limit_reset">Limita cererii de pictograme va fi resetată la fiecare actualizare.</string>
     <!-- Regular Request -->

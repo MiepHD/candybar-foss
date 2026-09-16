@@ -194,8 +194,8 @@ Google Playストアを開きダウンロードしてインストールします
     <string name="request_app_disabled">あなたは古いバージョンのアイコンパックを使用しています。リクエストしたアイコンは最新のバージョンに含まれている可能性があります。アイコンをリクエストするにはアプリを最新のバージョンに更新してください。</string>
     <string name="connection_error_long">サーバーからデータを読み込むことができませんでした。申し訳ありませんが、ネットワーク接続を確認してください。</string>
     <string name="unable_to_load_config">サーバーからのデータの取得中または読み込み中にエラーが発生しました。</string>
-    <string name="request_limit">主要アイコンリクエストでは%d個までリクエストすることができます。</string>
-    <string name="request_used">あなたは%d個のアイコンをリクエストしています。</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">プレミアムリクエストを購入することでさらにアイコンをリクエストすることができます。</string>
     <string name="request_limit_reset">アイコンリクエストの制限数はアップデート毎にリセットされます。</string>
     <!-- Regular Request -->

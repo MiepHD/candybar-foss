@@ -220,8 +220,8 @@
     <string name="connection_error_long">Unable to load data from server. Please, check your network connection.</string>
     <string name="unable_to_load_config">An error occurred while fetching or reading data from the server.</string>
 
-    <string name="request_limit">You can only make %d request(s) with regular request.</string>
-    <string name="request_used">You have requested %d icon(s).</string>
+    <string name="request_limit">Please install the Google Play Store version to create premium requests, or make a donation via one of the donation links and submit a request as explained on GitHub (MiepHD/cuscon).</string>
+    <string name="request_used"></string>
     <string name="request_limit_buy">You can buy Premium Requests to request more icons.</string>
     <string name="request_limit_reset">Icon request limit will be reset on every update.</string>
 

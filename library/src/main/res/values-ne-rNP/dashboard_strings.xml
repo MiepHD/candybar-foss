@@ -190,8 +190,8 @@
     <string name="request_app_disabled">तपाईं यो आइकन प्याकको पुरानो संस्करण प्रयोग गर्दै हुनुहुन्छ। अनुरोध गरिएको आइकनहरू नयाँ संस्करणमा समावेश हुन सक्छ। आइकन अनुरोध गर्न कृपया नौलो संस्करणमा अपडेट गर्नुहोस्।</string>
     <string name="connection_error_long">सर्भरबाट डाटा लोड गर्न सकिएन। कृपया तपाईंको नेटवर्क एक पटक जाँच्नुहोस्।</string>
     <string name="unable_to_load_config">सर्भरबाट डाटा ल्याउँदा / पढ्दा समस्या देखियो।</string>
-    <string name="request_limit">तपाईं मात्र नियमित अनुरोधमा केवल %d अनुरोध (हरू) गर्ना सक्नु हुनेछ।</string>
-    <string name="request_used">तपाईंले %d आइकन अनुरोध गर्नु भयो</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">तपाइँ धेरै आइकनहरू अनुरोध गर्न प्रिमियम प्यकेज खरीद गर्न सक्नुहुन्छ।</string>
     <string name="request_limit_reset">आइकन अनुरोध सीमा प्रत्येक अपडेटमा रिसेट हुनेछ।</string>
     <!-- Regular Request -->

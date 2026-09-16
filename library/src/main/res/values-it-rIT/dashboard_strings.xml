@@ -191,8 +191,8 @@
     <string name="request_app_disabled">Non stai utilizzando l\'ultima versione dell\'app e siccome le icone richieste potrebbero essere già state aggiunte nell\'ultimo update, devi aggiornare all\'ultima versione prima di poter effettuare una richiesta.</string>
     <string name="connection_error_long">Impossibile caricare i dati dal server. Per favore, controlla la tua connessione internet.</string>
     <string name="unable_to_load_config">Si è verificato un errore durante l\'acquisizione di informazioni dal server.</string>
-    <string name="request_limit">È possibile richiedere solo  %d  app con la richiesta free.</string>
-    <string name="request_used">Hai richiesto %d icone</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Puoi acquistare la funzione Premium per richiedere più icone.</string>
     <string name="request_limit_reset">Il limite delle icone richieste verrà azzerato ad ogni aggiornamento.</string>
     <!-- Regular Request -->

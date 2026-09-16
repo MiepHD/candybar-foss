@@ -165,8 +165,8 @@ Vous avez besoin d\'un lanceur tiers pour utiliser un pack d\'icônes.</string>
     <string name="request_app_disabled">Vous utilisez une ancienne version de ce pack d\'icônes, les icônes demandées peuvent être déjà incluses dans la dernière version. Veuillez mettre à jour l\'application pour demander des icônes.</string>
     <string name="connection_error_long">Impossible de charger les données du serveur. Veuillez vérifier votre connexion.</string>
     <string name="unable_to_load_config">Une erreur s\'est produite lors de la récupération/lecture des données du serveur.</string>
-    <string name="request_limit">Vous pouvez seulement faire %d demande(s) en demande classique.</string>
-    <string name="request_used">Vous avez demandé %d icône(s).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Vous pouvez acheter des Demandes Premium pour demander davantage d\'icônes.</string>
     <string name="request_limit_reset">La limite de demande d\'icône(s) sera réinitialisée à chaque mise à jour.</string>
     <!-- Regular Request -->

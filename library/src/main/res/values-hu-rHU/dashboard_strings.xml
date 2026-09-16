@@ -190,8 +190,8 @@
     <string name="request_app_disabled">Ennek az ikoncsomagnak egy régebbi verzióját használja. A kért ikonok a legújabb verzióban lehetnek. Az ikonok kéréséhez frissítse az alkalmazást a legújabb verzióra.</string>
     <string name="connection_error_long">Daten konnten nicht vom Server heruntergeladen werden. Bitte überprüfen Sie Ihre Internetverbindung.</string>
     <string name="unable_to_load_config">Hiba történt az adatok kiszolgálóról történő lekérése közben.</string>
-    <string name="request_limit">Csak %d db kérésére van lehetőség.</string>
-    <string name="request_used">Már %d alkalmazásikont kértél</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">További ikonok kéréséhez Prémium vásárlás szükséges.</string>
     <string name="request_limit_reset">Az ikonkérés határa minden frissítéskor visszaáll.</string>
     <!-- Regular Request -->

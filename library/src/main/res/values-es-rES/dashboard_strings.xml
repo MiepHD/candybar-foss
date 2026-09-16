@@ -162,8 +162,8 @@ No podrás usarlo.</string>
     <string name="request_app_disabled">Estás utilizando una versión anterior de este pack de iconos. La solicitud de iconos solo se puede hacer en la ultima versión. Actualice su aplicación a la última versión para solicitar iconos.</string>
     <string name="connection_error_long">No se pueden cargar datos del servidor. Por favor, verifique su conexión de red.</string>
     <string name="unable_to_load_config">Se ha producido un error al recuperar/leer los datos del servidor.</string>
-    <string name="request_limit">Sólo puedes hacer %d solicitud(es) con la solicitud normal.</string>
-    <string name="request_used">Has solicitado %d icono(s).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Puedes comprar \"Solicitudes Premium\" para solicitar más iconos.</string>
     <string name="request_limit_reset">El límite de solicitud de iconos se reseteará con cada actualización.</string>
     <!-- Regular Request -->

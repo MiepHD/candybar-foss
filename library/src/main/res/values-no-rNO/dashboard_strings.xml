@@ -194,8 +194,8 @@
     <string name="request_app_disabled">Du bruker en eldre versjon av dette ikonet. De forespurte ikonene kan tas med i den nyeste versjonen. Oppdater appen til den siste versjonen for å be om ikoner.</string>
     <string name="connection_error_long">Kan ikke laste inn data fra serveren. Kontroller nettverkstilkoblingen.</string>
     <string name="unable_to_load_config">Det oppstod en feil under henting eller lesing av data fra serveren.</string>
-    <string name="request_limit">Du kan bare gjøre %d forespørsel(er) med vanlig forespørsel.</string>
-    <string name="request_used">Du har forespurt %d ikon(er).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Du kan kjøpe Premium-forespørsler for å be om flere ikoner.</string>
     <string name="request_limit_reset">Ikonforespørsel grense vil bli tilbakestilt ved hver oppdatering.</string>
     <!-- Regular Request -->

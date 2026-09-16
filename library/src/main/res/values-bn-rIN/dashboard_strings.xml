@@ -193,8 +193,8 @@
     <string name="request_app_disabled">আপনি এই আইকন প্যাকের একটি পুরানো সংস্করণ ব্যবহার করছেন। অনুরোধকৃত আইকনগুলো সর্বশেষ সংস্করণে অন্তর্ভুক্ত করা হতে পারে। আইকনগুলির অনুরোধ করতে অনুগ্রহ করে আপনার অ্যাপ্লিকেশনটিকে সর্বশেষ সংস্করণে আপডেট করুন।</string>
     <string name="connection_error_long">সার্ভার থেকে তথ্য লোড করতে অক্ষম। অনুগ্রহ করে আপনার নেটওয়ার্ক সংযোগ পরীক্ষা করুন।</string>
     <string name="unable_to_load_config">সার্ভার থেকে উপাত্ত আনার অথবা পড়ার সময় একটি ত্রুটি সংঘটিত হয়েছে।</string>
-    <string name="request_limit">আপনি নিয়মিত অনুরোধ সহ কেবলমাত্র %dটি অনুরোধ(গুলি) করতে পারবেন।</string>
-    <string name="request_used">আপনি %d টি আইকন অনুরোধ করেছেন।</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">আপনি আরো আইকন অনুরোধ পাঠাতে প্রিমিয়াম অনুরোধ কিনতে পারেন।</string>
     <string name="request_limit_reset">প্রতিটি আপডেট এর পর আইকন অনুরোধ সীমা পুনরায় সেট করা হবে।</string>
     <!-- Regular Request -->

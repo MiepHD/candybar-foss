@@ -193,8 +193,8 @@
     <string name="request_app_disabled">Používáte starší verzi tohoto balíčku ikon. Požadované ikony mohou být obsaženy v nejnovější verzi. Pro vyžádání ikon aktualizujte aplikaci na nejnovější verzi.</string>
     <string name="connection_error_long">Nelze načíst data ze serveru. Zkontrolujte prosím své síťové připojení.</string>
     <string name="unable_to_load_config">Při načítání/čtení dat ze serveru došlo k chybě.</string>
-    <string name="request_limit">Počet ikon, o které můžete zdarma požádat: %d.</string>
-    <string name="request_used">Počet ikon, o které jste již požádali: %d.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Pro více požadavků na ikony si můžete zakoupit prémiový požadavek.</string>
     <string name="request_limit_reset">Limit požadavku na ikonu bude resetován při každé aktualizaci.</string>
     <!-- Regular Request -->

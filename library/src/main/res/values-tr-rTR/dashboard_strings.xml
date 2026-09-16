@@ -193,8 +193,8 @@
     <string name="request_app_disabled">Bu simge paketinin daha eski bir sürümünü kullanıyorsunuz. İstenen simgeler en son sürüme dahil edilmiş olabilir. Simge istemek için lütfen uygulamanızı en son sürüme güncelleyin.</string>
     <string name="connection_error_long">Sunucudan veri yüklenemiyor. Lütfen ağ bağlantınızı kontrol edin.</string>
     <string name="unable_to_load_config">Sunucudan veri alınırken/okunurken bir hata oluştu.</string>
-    <string name="request_limit">Yalnızca normal istekle %d istek(ler)inde bulunabilirsiniz.</string>
-    <string name="request_used">%d simge isteğinde bulundunuz.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Daha fazla simge istemek için Premium İstekler satın alabilirsiniz.</string>
     <string name="request_limit_reset">Her güncelleme için simge istek limiti sıfırlanacaktır.</string>
     <!-- Regular Request -->

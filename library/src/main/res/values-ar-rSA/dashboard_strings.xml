@@ -187,8 +187,8 @@
     <string name="request_app_disabled">أنت تستعمل إصداراً أقدم من حزمة الأيقونات هذه. الأيقونات التي قمت بطلبها قد تكون مضمنة في الإصدار الأحدث. يرجى تحديث تطبيقك إلى أحدث إصدار لطلب الأيقونات.</string>
     <string name="connection_error_long">تعذر تحميل البيانات من الخادم. رجاءاً، تحقق من اتصالك بالشبكة.</string>
     <string name="unable_to_load_config">حدث خطأ أثناء جلب/قراءة البيانات من الخادم.</string>
-    <string name="request_limit">يسمح لك بعمل %d طلب(ات) فقط بواسطة الطلب العادي.</string>
-    <string name="request_used">لقد قمت بعمل %d طلب(ات) أيقونات.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">يمكنك شراء الطلبات المتميزة لطلب المزيد من الأيقونات.</string>
     <string name="request_limit_reset">سيتم إعادة تعيين حد طلب الأيقونات عند كل تحديث.</string>
     <!-- Regular Request -->

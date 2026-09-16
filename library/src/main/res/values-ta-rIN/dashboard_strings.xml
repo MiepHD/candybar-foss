@@ -195,8 +195,8 @@
     <string name="request_app_disabled">நீங்கள் பயன்படுத்துகிறீர்கள் இந்த ஐகான் பேக்கின் பழைய பதிப்பை. கோரப்பட்ட சின்னங்கள் சமீபத்திய பதிப்பில் சேர்க்கப்படலாம். ஐகான்களைக் கோர உங்கள் செயலியைச் சமீபத்திய பதிப்பிற்குப் புதுப்பிக்கவும்.</string>
     <string name="connection_error_long">சேவகனிலிருந்து தரவை நினைவேற்ற இயலவில்லை. தயவுசெய்து, உங்கள் நெட்வொர்க் இணைப்பைச் சரிபார்க்கவும்.</string>
     <string name="unable_to_load_config">சேவகனிலிருந்து தரவைப் பெறும்போது அல்லது படிக்கும்போது பிழை ஏற்பட்டது.</string>
-    <string name="request_limit">வழக்கமான கோரிக்கையுடன் %d கோரிக்கை(களை) மட்டுமே நீங்கள் செய்ய முடியும்.</string>
-    <string name="request_used">நீங்கள் கோரியுள்ளீர்கள் %d ஐகான்(கள்).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">You can buy Premium Requests to request more icons.</string>
     <string name="request_limit_reset">ஒவ்வொரு புதுப்பிப்பிலும் ஐகான் கோரிக்கை வரம்பு மீட்டமைக்கப்படும்.</string>
     <!-- Regular Request -->

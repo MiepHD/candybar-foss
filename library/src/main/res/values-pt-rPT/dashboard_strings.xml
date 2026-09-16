@@ -193,8 +193,8 @@
     <string name="request_app_disabled">Você está usando uma versão antiga deste pacote de ícones. Os ícones solicitados podem ser incluídos na versão mais recente. Por favor, atualize seu aplicativo para a versão mais recente para solicitar ícones.</string>
     <string name="connection_error_long">Não foi possível carregar os dados do servidor. Por favor, verifique sua conexão de rede.</string>
     <string name="unable_to_load_config">Ocorreu um erro ao obter ou ler dados do servidor.</string>
-    <string name="request_limit">Você só pode fazer solicitações %d com solicitação regular.</string>
-    <string name="request_used">Você solicitou %d ícone(s).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Você pode comprar pedidos Premium para solicitar mais ícones.</string>
     <string name="request_limit_reset">Limite de pedidos de ícone será redefinido em cada atualização.</string>
     <!-- Regular Request -->

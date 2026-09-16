@@ -194,8 +194,8 @@
     <string name="request_app_disabled">Du bruger en ældre version af denne ikonpakke. De ønskede ikoner kan være inkluderet i den seneste version. Opdater venligst din app til den nyeste version for at anmode om ikoner.</string>
     <string name="connection_error_long">Kan ikke indlæse data fra serveren. Tjek venligst din netværksforbindelse.</string>
     <string name="unable_to_load_config">Der opstod en fejl under hentning eller læsning af data fra serveren.</string>
-    <string name="request_limit">Du kan kun foretage %d forespørgsler med regelmæssig anmodning.</string>
-    <string name="request_used">Du har anmodet om %d ikoner.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Du kan købe Premium-anmodninger for at anmode om flere ikoner.</string>
     <string name="request_limit_reset">Grænsen for ikonforespørgsler vil blive nulstillet ved hver opdatering.</string>
     <!-- Regular Request -->

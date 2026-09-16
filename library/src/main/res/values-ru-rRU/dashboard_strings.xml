@@ -192,8 +192,8 @@
     <string name="request_app_disabled">Вы используете старую версию этого набора значков. Запрошенные иконки могут быть включены в последнюю версию. Пожалуйста, обновите приложение до последней версии, чтобы запросить иконки.</string>
     <string name="connection_error_long">Не удается загрузить данные с сервера. Пожалуйста, проверьте подключение к сети.</string>
     <string name="unable_to_load_config">Произошла ошибка при получении или чтении данных с сервера.</string>
-    <string name="request_limit">Вы можете сделать %d только запрос(ов) с обычным запросом.</string>
-    <string name="request_used">Вы имеете %d запрошенных иконок.</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Вы можете купить Премиум запросы и просить больше значков.</string>
     <string name="request_limit_reset">Ограничение запросов сбрасывается при каждом обновлении.</string>
     <!-- Regular Request -->

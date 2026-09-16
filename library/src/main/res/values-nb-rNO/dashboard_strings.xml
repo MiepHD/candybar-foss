@@ -169,8 +169,8 @@
     <string name="connection_error_long">Kunne ikke laste inn data fra tjener. Sjekk din nettverkstilkobling.</string>
     <string name="unable_to_load_config">Klarte ikke å hente/lese data fra tjeneren.</string>
 
-    <string name="request_limit">Du kan kun lage %d forespørsler med vanlig forespørsel.</string>
-    <string name="request_used">Du har forespurt %d ikon(er).</string>
+    
+    <string name="request_used"></string>
     <string name="request_limit_buy">Du kan kjøpe premiumsforespørsler for å forespørre flere ikoner.</string>
     <string name="request_limit_reset">Ikonforespørselsgrensen vil bli tilbakestilt ved hver oppgradering.</string>
 
