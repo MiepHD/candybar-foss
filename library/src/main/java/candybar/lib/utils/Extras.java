@@ -31,6 +31,7 @@ public abstract class Extras {
         WALLPAPERS("wallpapers"),
         PRESETS("presets"),
         SETTINGS("settings"),
+        CUSTOM_ICONS("custom_icons"),
         FAQS("faqs"),
         ABOUT("about");
 

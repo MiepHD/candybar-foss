@@ -52,12 +52,13 @@ import candybar.lib.preferences.Preferences;
 public class Database extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "candybar_database";
-    private static final int DATABASE_VERSION = 11;
+    private static final int DATABASE_VERSION = 12;
 
     private static final String TABLE_REQUEST = "icon_request";
     private static final String TABLE_PREMIUM_REQUEST = "premium_request";
     private static final String TABLE_WALLPAPERS = "wallpapers";
     private static final String TABLE_BOOKMARKED_ICONS = "bookmarked_icons";
+    private static final String TABLE_CUSTOM_MAPPINGS = "custom_icon_mappings";
 
     private static final String KEY_ID = "id";
 
@@ -66,6 +67,8 @@ public class Database extends SQLiteOpenHelper {
 
     private static final String KEY_NAME = "name";
     private static final String KEY_ACTIVITY = "activity";
+    private static final String KEY_DRAWABLE_NAME = "drawable_name";
+    private static final String KEY_DRAWABLE_TITLE = "drawable_title";
     private static final String KEY_REQUESTED_ON = "requested_on";
 
     private static final String KEY_AUTHOR = "author";
@@ -129,10 +132,17 @@ public class Database extends SQLiteOpenHelper {
                 KEY_NAME + " TEXT NOT NULL, " +
                 KEY_TITLE + " TEXT NOT NULL, " +
                 "UNIQUE (" + KEY_NAME + ") ON CONFLICT IGNORE)";
+        String CREATE_TABLE_CUSTOM_MAPPINGS = "CREATE TABLE IF NOT EXISTS " + TABLE_CUSTOM_MAPPINGS + "(" +
+                KEY_ID + " INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, " +
+                KEY_ACTIVITY + " TEXT NOT NULL, " +
+                KEY_DRAWABLE_NAME + " TEXT NOT NULL, " +
+                KEY_DRAWABLE_TITLE + " TEXT, " +
+                "UNIQUE (" + KEY_ACTIVITY + ") ON CONFLICT REPLACE)";
         db.execSQL(CREATE_TABLE_REQUEST);
         db.execSQL(CREATE_TABLE_PREMIUM_REQUEST);
         db.execSQL(CREATE_TABLE_WALLPAPER);
         db.execSQL(CREATE_TABLE_BOOKMARKED_ICONS);
+        db.execSQL(CREATE_TABLE_CUSTOM_MAPPINGS);
     }
 
     @Override
@@ -655,4 +665,49 @@ public class Database extends SQLiteOpenHelper {
         mDatabase.get().mSQLiteDatabase.delete("SQLITE_SEQUENCE", "NAME = ?", new String[]{TABLE_WALLPAPERS});
         mDatabase.get().mSQLiteDatabase.delete(TABLE_WALLPAPERS, null, null);
     }
+
+    public void saveCustomIconMapping(String activity, String drawableName, String drawableTitle) {
+        if (!openDatabase()) {
+            LogUtil.e("Database error: saveCustomIconMapping() failed to open database");
+            return;
+        }
+
+        ContentValues values = new ContentValues();
+        values.put(KEY_ACTIVITY, activity);
+        values.put(KEY_DRAWABLE_NAME, drawableName);
+        values.put(KEY_DRAWABLE_TITLE, drawableTitle);
+
+        mDatabase.get().mSQLiteDatabase.insert(TABLE_CUSTOM_MAPPINGS, null, values);
+    }
+
+    public void deleteCustomIconMapping(String activity) {
+        if (!openDatabase()) {
+            LogUtil.e("Database error: deleteCustomIconMapping() failed to open database");
+            return;
+        }
+
+        mDatabase.get().mSQLiteDatabase.delete(TABLE_CUSTOM_MAPPINGS, KEY_ACTIVITY + " = ?", new String[]{activity});
+    }
+
+    public java.util.Map<String, String[]> getCustomIconMappings() {
+        java.util.Map<String, String[]> mappings = new java.util.HashMap<>();
+        if (!openDatabase()) {
+            LogUtil.e("Database error: getCustomIconMappings() failed to open database");
+            return mappings;
+        }
+
+        Cursor cursor = mDatabase.get().mSQLiteDatabase.query(TABLE_CUSTOM_MAPPINGS,
+                null, null, null, null, null, null);
+        if (cursor.moveToFirst()) {
+            do {
+                String activity = cursor.getString(cursor.getColumnIndex(KEY_ACTIVITY));
+                String drawableName = cursor.getString(cursor.getColumnIndex(KEY_DRAWABLE_NAME));
+                String drawableTitle = cursor.getString(cursor.getColumnIndex(KEY_DRAWABLE_TITLE));
+                mappings.put(activity, new String[]{drawableName, drawableTitle});
+            } while (cursor.moveToNext());
+        }
+        cursor.close();
+        return mappings;
+    }
 }
+
