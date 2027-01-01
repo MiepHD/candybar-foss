@@ -28,6 +28,7 @@ import candybar.lib.activities.CandyBarMainActivity;
 import candybar.lib.adapters.IconsAdapter;
 import candybar.lib.applications.CandyBarApplication;
 import candybar.lib.databases.Database;
+import candybar.lib.fragments.dialog.IconPickerDialogFragment;
 import candybar.lib.items.Icon;
 import me.zhanghai.android.fastscroll.FastScrollerBuilder;
 
@@ -41,6 +42,8 @@ import me.zhanghai.android.fastscroll.FastScrollerBuilder;
  * You may obtain a copy of the License at
  *
  *      http://www.apache.org/licenses/LICENSE-2.0
+import candybar.lib.fragments.dialog.IconPickerDialogFragment;
+
  *
  * Unless required by applicable law or agreed to in writing, software
  * distributed under the License is distributed on an "AS IS" BASIS,
@@ -124,6 +127,12 @@ public class IconsFragment extends Fragment {
                         ColorHelper.getAttributeColor(requireActivity(), android.R.attr.textColorSecondary)));
 
         mAdapter = new IconsAdapter(requireActivity(), mIcons, this, isBookmarksFragment);
+        
+        // If there's a global listener set, apply it to the adapter
+        if (IconPickerDialogFragment.sIconSelectedListener != null) {
+            mAdapter.setOnIconSelectedListener(IconPickerDialogFragment.sIconSelectedListener);
+        }
+        
         mRecyclerView.setAdapter(mAdapter);
         iconsAdapters.add(new WeakReference<>(mAdapter));
     }

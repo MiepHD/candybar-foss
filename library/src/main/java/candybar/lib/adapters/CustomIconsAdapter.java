@@ -12,6 +12,8 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.FragmentActivity;
+
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
@@ -96,6 +98,7 @@ public class CustomIconsAdapter extends RecyclerView.Adapter<CustomIconsAdapter.
             if (pos == RecyclerView.NO_POSITION) return;
             IconPickerDialogFragment.showIconPicker(
                     ((AppCompatActivity) mContext).getSupportFragmentManager(),
+                    (FragmentActivity) mContext,
                     icon -> {
                         CustomIconMapping current = mMappings.get(pos);
                         current.setMappedIcon(icon.getDrawableName(), icon.getTitle(), icon.getRes());

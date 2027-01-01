@@ -12,6 +12,8 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
+import candybar.lib.fragments.dialog.IconPickerDialogFragment;
+
 import android.widget.ImageView;
 import android.widget.TextView;
 
@@ -43,6 +45,9 @@ import candybar.lib.fragments.IconsFragment;
 import candybar.lib.helpers.IconsHelper;
 import candybar.lib.helpers.IntentHelper;
 import candybar.lib.items.Icon;
+
+import candybar.lib.activities.CandyBarMainActivity;
+import candybar.lib.utils.Extras;
 
 /*
  * CandyBar - Material Dashboard
@@ -76,7 +81,12 @@ public class IconsAdapter extends RecyclerView.Adapter<IconsAdapter.ViewHolder> 
     private int visibleEnd;
 
     private final boolean mIsShowIconName;
+    public void setOnIconSelectedListener(IconPickerDialogFragment.OnIconSelectedListener listener) {
+        mOnIconSelectedListener = listener;
+    }
+
     private final boolean mIsBookmarkMode;
+    private IconPickerDialogFragment.OnIconSelectedListener mOnIconSelectedListener;
 
     // NOTE: In bookmark mode we don't need to optimize things a lot
     // It's not like the users are going to bookmark a lot
@@ -352,7 +362,20 @@ public class IconsAdapter extends RecyclerView.Adapter<IconsAdapter.ViewHolder> 
                     setChecked(!isChecked, true);
                 } else {
                     SoftKeyboardHelper.closeKeyboard(mContext);
-                    IconsHelper.selectIcon(mContext, IntentHelper.sAction, mIcons.get(position));
+                    if (mOnIconSelectedListener != null) {
+                        mOnIconSelectedListener.onIconSelected(mIcons.get(position));
+                        // Reset listener after use if needed, 
+                        // or handle dismissing the activity/fragment
+                        mOnIconSelectedListener = null;
+                        IconPickerDialogFragment.sIconSelectedListener = null;
+                        // Navigate back
+                        if (mContext instanceof CandyBarMainActivity) {
+                            ((CandyBarMainActivity) mContext).selectPosition(Extras.Tag.CUSTOM_ICONS.idx);
+                        }
+
+                    } else {
+                        IconsHelper.selectIcon(mContext, IntentHelper.sAction, mIcons.get(position));
+                    }
                 }
             }
         }
