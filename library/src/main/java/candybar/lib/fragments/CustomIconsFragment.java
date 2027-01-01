@@ -71,6 +71,7 @@ public class CustomIconsFragment extends Fragment implements View.OnClickListene
     private CustomIconsAdapter mAdapter;
     private AsyncTaskBase mAsyncTask;
 
+    private static int sSavedScrollPosition = -1;
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
@@ -295,6 +296,22 @@ public class CustomIconsFragment extends Fragment implements View.OnClickListene
             }
         }
     }
-}
 
+    @Override
+    public void onPause() {
+        super.onPause();
+        if (mRecyclerView != null && mRecyclerView.getLayoutManager() != null) {
+            sSavedScrollPosition = ((LinearLayoutManager) mRecyclerView.getLayoutManager()).findFirstVisibleItemPosition();
+        }
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        if (mRecyclerView != null && mRecyclerView.getLayoutManager() != null && sSavedScrollPosition != -1) {
+            ((LinearLayoutManager) mRecyclerView.getLayoutManager()).scrollToPositionWithOffset(sSavedScrollPosition, 0);
+            sSavedScrollPosition = -1;
+        }
+    }
+}
 
